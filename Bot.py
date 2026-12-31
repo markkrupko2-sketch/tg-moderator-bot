@@ -2,7 +2,7 @@ import logging
 import re
 import os
 import threading
-from http.server import BaseHTTPRequestHandler, HHTPServer
+from http.server import BaseHTTPRequestHandler, HTTPServer
 from datetime import datetime, timedelta
 from collections import defaultdict
 from telegram import Update, ChatPermissions, MessageEntity
