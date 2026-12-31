@@ -10,7 +10,7 @@ from telegram.ext import Application, CommandHandler, MessageHandler, filters, C
 
 # ================= НАСТРОЙКИ =================
 BOT_TOKEN = "9227129375:AAG76odizEPqVUB5FmdsdzRxQ7a6OTdsJTA"
-GROUP_ID = -1005329200978  # ВСТАВЬТЕ ID ВАШЕЙ ГРУППЫ (чата комментариев)
+GROUP_ID = -1006065345767  # ВСТАВЬТЕ ID ВАШЕЙ ГРУППЫ (чата комментариев)
 
 # Настройка антиспама
 SPAM_LIMIT = 5       # Максимум сообщений
